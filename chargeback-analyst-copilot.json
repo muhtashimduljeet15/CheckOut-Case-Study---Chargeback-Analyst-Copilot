@@ -1,0 +1,8 @@
+{
+  "app": "chargeback-analyst-copilot",
+  "exportedAt": "2026-12-20T19:46:08.771Z",
+  "format": "retool-agent-source-export/1",
+  "note": "Retool agent app source. Backend functions run on Retool serverless runtime (retoolDb + managed Anthropic resources); recreate in a Retool org to run. Excluded: node_modules, frontend/lib/shadcn (stock shadcn/ui), frontend/hooks/backend (auto-generated per-deployment hooks), backend/resources (auto-generated).",
+  "fileCount": 0,
+  "files": {}
+}
